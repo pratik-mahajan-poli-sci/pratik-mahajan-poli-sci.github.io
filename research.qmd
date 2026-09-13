@@ -24,23 +24,23 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>The Politics of Indigenous-Reserved Seat Vacancies in India's Village Councils</h3>
-          <div class="meta-row">
-            <p class="meta-text"><em>With <a href="https://alyssaheinze.github.io/">Alyssa Heinze</a></em></p>
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-
-        <article class="entry-card">
           <h3>Votes without Ideological Conversion: The Case of Hindu Nationalism and Indigenous Voters in India</h3>
           <div class="meta-row">
-            <span class="pill">Under Review</span>
+            <span class="pill">Revise and Resubmit</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">
                 <p>Religious nationalist parties answer to movements that seek ideological transformation alongside votes. I ask what happens to religious identity when such a party reaches a marginalized electorate through local networks, welfare access, and embedded leaders. I describe this route as leader-mediated expansion and argue that it produces mediated incorporation: the party's religious project travels through politicians who must remain credible to voters whose religious lives are plural. Voters may become more open to the movement's claims, while refusing the hierarchy of identities it seeks to impose. I test the argument in India, where the BJP won an indigenous reserved constituency held by its opposition for six decades, drawing on five months of fieldwork, 120 interviews, and a visual conjoint experiment with 678 indigenous Bhil respondents. I show that religious nationalist parties can win new electorates and broaden tolerance for their language without remaking the identities voters use to define themselves.</p>
               </div>
             </details>
+          </div>
+        </article>
+
+        <article class="entry-card">
+          <h3>The Politics of Indigenous-Reserved Seat Vacancies in India's Village Councils</h3>
+          <div class="meta-row">
+            <p class="meta-text"><em>With <a href="https://alyssaheinze.github.io/">Alyssa Heinze</a></em></p>
+            <span class="pill">Work in Progress</span>
           </div>
         </article>
       </div>
@@ -101,7 +101,7 @@ format:
           <h3>Who Tolerates Dynastic Politicians? Political Ambition and Candidate Evaluation in India</h3>
           <div class="meta-row">
             <p class="meta-text"><em>With <a href="https://cprindia.org/people/rahul-verma/">Rahul Verma</a></em></p>
-            <span class="pill">Under Review</span>
+            <span class="pill">Working Paper</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">

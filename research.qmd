@@ -7,19 +7,14 @@ format:
 ---
 
 ```{=html}
-<style>
-  .research-page .section-title {
-    scroll-margin-top: 5rem;
-  }
-</style>
 <div class="page-shell research-page">
-  <nav class="meta-row" aria-label="Jump to a research theme">
-    <a class="link-pill" href="#parties-and-voter-linkage">Parties and Voter Linkage</a>
-    <a class="link-pill" href="#local-and-traditional-governance">Local and Traditional Governance</a>
-    <a class="link-pill" href="#politics-of-land-and-property">Politics of Land and Property</a>
+  <nav class="meta-row research-tabs" aria-label="Research themes">
+    <a class="link-pill" id="tab-parties" href="#parties-and-voter-linkage">Parties and Voter Linkage</a>
+    <a class="link-pill" id="tab-governance" href="#local-and-traditional-governance">Local and Traditional Governance</a>
+    <a class="link-pill" id="tab-land" href="#politics-of-land-and-property">Politics of Land and Property</a>
   </nav>
 
-  <section class="section-block">
+  <section class="section-block" id="panel-parties">
     <h2 class="section-title" id="parties-and-voter-linkage">Parties and Voter Linkage</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
@@ -99,7 +94,7 @@ format:
     </div>
   </section>
 
-  <section class="section-block">
+  <section class="section-block" id="panel-governance">
     <h2 class="section-title" id="local-and-traditional-governance">Local and Traditional Governance</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
@@ -167,12 +162,12 @@ format:
     </div>
   </section>
 
-  <section class="section-block">
+  <section class="section-block" id="panel-land">
     <h2 class="section-title" id="politics-of-land-and-property">Politics of Land and Property</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
-        <img src="land-rights.jpg" alt="Tribal forest land in Jalgaon" loading="lazy">
-        <figcaption>Tribal Forest Land in Jalgaon</figcaption>
+        <img src="land-rights.jpg" alt="Tribal Forest Land" loading="lazy">
+        <figcaption>Tribal Forest Land</figcaption>
       </figure>
       <div class="card-stack">
         <article class="entry-card">
@@ -206,4 +201,64 @@ format:
     </div>
   </section>
 </div>
+<script>
+  const researchTabs = document.querySelector(".research-tabs");
+  const themes = Array.from(researchTabs.querySelectorAll("a"), (tab) => ({
+    tab,
+    panel: document.getElementById(tab.getAttribute("href").slice(1)).closest("section")
+  }));
+
+  function selectResearchTheme(selected, updateUrl = false) {
+    for (const theme of themes) {
+      const active = theme === selected;
+      theme.tab.setAttribute("aria-selected", String(active));
+      theme.tab.tabIndex = active ? 0 : -1;
+      theme.panel.hidden = !active;
+    }
+
+    const hash = selected.tab.getAttribute("href");
+    if (updateUrl && location.hash !== hash) {
+      history.pushState(null, "", hash);
+    }
+  }
+
+  function selectResearchThemeFromUrl() {
+    const target = document.getElementById(location.hash.slice(1));
+    selectResearchTheme(themes.find(({ panel }) => panel.contains(target)) || themes[0]);
+  }
+
+  researchTabs.setAttribute("role", "tablist");
+  themes.forEach((theme, index) => {
+    const { tab, panel } = theme;
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", panel.id);
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-labelledby", tab.id);
+    panel.tabIndex = 0;
+
+    tab.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectResearchTheme(theme, true);
+    });
+
+    tab.addEventListener("keydown", (event) => {
+      let next;
+      switch (event.key) {
+        case "ArrowLeft": next = (index + themes.length - 1) % themes.length; break;
+        case "ArrowRight": next = (index + 1) % themes.length; break;
+        case "Home": next = 0; break;
+        case "End": next = themes.length - 1; break;
+        case " ": next = index; break;
+        default: return;
+      }
+      event.preventDefault();
+      selectResearchTheme(themes[next], true);
+      themes[next].tab.focus();
+    });
+  });
+
+  window.addEventListener("hashchange", selectResearchThemeFromUrl);
+  selectResearchThemeFromUrl();
+</script>
 ```

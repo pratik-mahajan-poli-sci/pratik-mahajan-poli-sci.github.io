@@ -38,11 +38,16 @@ body.index .main-container {
   --site-shadow: 0 18px 40px rgba(47, 33, 16, 0.08);
 }
 
+html,
 body {
-  background:
-    radial-gradient(circle at top left, rgba(216, 230, 222, 0.7), transparent 28rem),
-    radial-gradient(circle at top right, rgba(231, 212, 185, 0.65), transparent 24rem),
-    linear-gradient(180deg, #fcf8f1 0%, var(--site-bg) 100%);
+  background-color: var(--site-bg);
+}
+
+body {
+  min-height: 100vh;
+  background-image: linear-gradient(180deg, #fcf8f1, var(--site-bg));
+  background-repeat: no-repeat;
+  background-size: 100% 32rem;
   color: var(--site-ink);
 }
 
@@ -262,6 +267,40 @@ main.content.column-page,
   background: rgba(47, 91, 76, 0.14);
   border-color: rgba(47, 91, 76, 0.26);
   transform: translateY(-1px);
+}
+
+.research-tabs .link-pill {
+  min-height: 44px;
+  padding: 0.69rem 1.35rem;
+  font-size: 1.11rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: none;
+}
+
+.research-tabs .link-pill[aria-selected="true"] {
+  background: var(--site-accent);
+  color: #fff;
+}
+
+.research-page .section-block[hidden] {
+  display: none;
+}
+
+.research-page .section-title {
+  scroll-margin-top: 5rem;
+}
+
+.research-page .meta-row > .pill,
+.research-page details.inline-toggle > summary {
+  min-height: 2.125rem;
+  line-height: 1.2;
+  margin: 0;
+  padding-block: 0.4rem;
+}
+
+.research-page details.inline-toggle[open] > summary {
+  align-self: flex-start;
 }
 
 details.inline-toggle {

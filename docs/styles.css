@@ -299,6 +299,14 @@ main.content.column-page,
   padding-block: 0.4rem;
 }
 
+.research-page .meta-row > .meta-text {
+  flex-basis: 100%;
+}
+
+.research-page .meta-row > details.inline-toggle {
+  margin: 0;
+}
+
 .research-page details.inline-toggle[open] > summary {
   align-self: flex-start;
 }

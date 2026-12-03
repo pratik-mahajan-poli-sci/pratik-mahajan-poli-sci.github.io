@@ -7,9 +7,20 @@ format:
 ---
 
 ```{=html}
-<div class="page-shell">
+<style>
+  .research-page .section-title {
+    scroll-margin-top: 5rem;
+  }
+</style>
+<div class="page-shell research-page">
+  <nav class="meta-row" aria-label="Jump to a research theme">
+    <a class="link-pill" href="#parties-and-voter-linkage">Parties and Voter Linkage</a>
+    <a class="link-pill" href="#local-and-traditional-governance">Local and Traditional Governance</a>
+    <a class="link-pill" href="#politics-of-land-and-property">Politics of Land and Property</a>
+  </nav>
+
   <section class="section-block">
-    <h2 class="section-title">Parties and Voter Linkage</h2>
+    <h2 class="section-title" id="parties-and-voter-linkage">Parties and Voter Linkage</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
         <img src="pw%20training.jpg" alt="Party worker training" loading="lazy">
@@ -89,7 +100,7 @@ format:
   </section>
 
   <section class="section-block">
-    <h2 class="section-title">Local and Traditional Governance</h2>
+    <h2 class="section-title" id="local-and-traditional-governance">Local and Traditional Governance</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
         <img src="landing%20page%20image.jpg" alt="Residents gathered outdoors for an Adivasi village meeting" loading="lazy">
@@ -157,7 +168,7 @@ format:
   </section>
 
   <section class="section-block">
-    <h2 class="section-title">Politics of Land and Property</h2>
+    <h2 class="section-title" id="politics-of-land-and-property">Politics of Land and Property</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
         <img src="land-rights.jpg" alt="Tribal forest land in Jalgaon" loading="lazy">

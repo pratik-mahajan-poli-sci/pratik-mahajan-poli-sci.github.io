@@ -92,8 +92,8 @@ format:
     <h2 class="section-title">Local and Traditional Governance</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
-        <img src="landing%20page%20image.jpg" alt="Residents gathered outdoors for a Gram Sabha meeting" loading="lazy">
-        <figcaption>Gram Sabha meeting</figcaption>
+        <img src="landing%20page%20image.jpg" alt="Residents gathered outdoors for an Adivasi village meeting" loading="lazy">
+        <figcaption>Adivasi village meeting</figcaption>
       </figure>
       <div class="card-stack">
         <article class="entry-card">

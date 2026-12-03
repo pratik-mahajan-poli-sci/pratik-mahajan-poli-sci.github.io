@@ -9,52 +9,6 @@ format:
 ```{=html}
 <div class="page-shell">
   <section class="section-block">
-    <h2 class="section-title">Politics of Land and Property</h2>
-    <div class="feature-layout">
-      <figure class="feature-figure">
-        <img src="land-rights.jpg" alt="Land and property rights fieldwork" loading="lazy">
-        <figcaption>Land and property rights fieldwork</figcaption>
-      </figure>
-      <div class="card-stack">
-        <article class="entry-card">
-          <h3>Two Roads to Environmental Exposure: The Politics of Downgrading in India and Downsizing in Brazil</h3>
-          <div class="meta-row">
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-
-        <article class="entry-card">
-          <h3>Who Secures Individual Forest Rights? The Politics of Land Recognition in India</h3>
-          <div class="meta-row">
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-
-        <article class="entry-card">
-          <h3>Governing the Forest Commons: The Politics of Community Forest Rights in India</h3>
-          <div class="meta-row">
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-
-        <article class="entry-card">
-          <h3>Decentralizing Authority: Indigenous Self-Government under India's PESA Act</h3>
-          <div class="meta-row">
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-
-        <article class="entry-card">
-          <h3>Land Restitution and Indigenous Political Authority: The U.S. Land Buy-Back Program</h3>
-          <div class="meta-row">
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-block">
     <h2 class="section-title">Parties and Voter Linkage</h2>
     <div class="feature-layout">
       <figure class="feature-figure">
@@ -107,7 +61,7 @@ format:
           <h3>Ambition and Accommodation: How Aspiring Candidates View Dynastic Power within Indian Parties</h3>
           <div class="meta-row">
             <p class="meta-text"><em>With <a href="https://cprindia.org/people/rahul-verma/">Rahul Verma</a></em></p>
-            <span class="pill">Working Paper</span>
+            <span class="pill">Under Review</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">
@@ -157,6 +111,20 @@ format:
         </article>
 
         <article class="entry-card">
+          <h3>Representation without Competition: The Politics of Unopposed Seats in Indian Village Councils</h3>
+          <div class="meta-row">
+            <span class="pill">Working Paper</span>
+          </div>
+        </article>
+
+        <article class="entry-card">
+          <h3>When Representation Disappears: Nested Local Government and Bureaucratic Takeover in India</h3>
+          <div class="meta-row">
+            <span class="pill">Working Paper</span>
+          </div>
+        </article>
+
+        <article class="entry-card">
           <h3>The Politics of Indigenous-Reserved Seat Vacancies in India's Village Councils</h3>
           <div class="meta-row">
             <p class="meta-text"><em>With <a href="https://alyssaheinze.github.io/">Alyssa Heinze</a></em></p>
@@ -171,13 +139,6 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>Representation without Competition: The Politics of Unopposed Seats in Indian Village Councils</h3>
-          <div class="meta-row">
-            <span class="pill">Work in Progress</span>
-          </div>
-        </article>
-
-        <article class="entry-card">
           <h3>Inequality and Political Candidacy in India's Village Councils</h3>
           <div class="meta-row">
             <p class="meta-text"><em>With <a href="https://priyadarshiamar.github.io/">Priyadarshi Amar</a></em></p>
@@ -186,9 +147,48 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>When Representation Disappears: Nested Local Government and Bureaucratic Takeover in India</h3>
+          <h3>Decentralizing Authority: Indigenous Self-Government under India's PESA Act</h3>
+          <div class="meta-row">
+            <span class="pill">Work in Progress</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <h2 class="section-title">Politics of Land and Property</h2>
+    <div class="feature-layout">
+      <figure class="feature-figure">
+        <img src="land-rights.jpg" alt="Land and property rights fieldwork" loading="lazy">
+        <figcaption>Land and property rights fieldwork</figcaption>
+      </figure>
+      <div class="card-stack">
+        <article class="entry-card">
+          <h3>Two Roads to Environmental Exposure: The Politics of Downgrading in India and Downsizing in Brazil</h3>
           <div class="meta-row">
             <span class="pill">Working Paper</span>
+          </div>
+        </article>
+
+        <article class="entry-card">
+          <h3>Who Secures Individual Forest Rights? The Politics of Land Recognition in India</h3>
+          <div class="meta-row">
+            <span class="pill">Work in Progress</span>
+          </div>
+        </article>
+
+        <article class="entry-card">
+          <h3>Governing the Forest Commons: The Politics of Community Forest Rights in India</h3>
+          <div class="meta-row">
+            <span class="pill">Work in Progress</span>
+          </div>
+        </article>
+
+        <article class="entry-card">
+          <h3>Land Restitution and Indigenous Political Authority: The U.S. Land Buy-Back Program</h3>
+          <div class="meta-row">
+            <span class="pill">Work in Progress</span>
           </div>
         </article>
       </div>

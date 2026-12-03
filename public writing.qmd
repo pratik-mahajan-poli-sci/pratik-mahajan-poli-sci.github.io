@@ -39,7 +39,7 @@ format:
       <article class="writing-card">
         <img src="india-816-map.jpg" alt="Maps comparing current and hypothetical Lok Sabha constituency reservations" style="object-fit: contain; background: white;">
         <div class="writing-card-body">
-          <p class="eyebrow">Interactive Atlas</p>
+          <p class="eyebrow">Interactive Delimitation Atlas</p>
           <h3>India at 816 Lok Sabha Seats</h3>
           <p class="writing-note">Explore how alternative constituency boundaries would have translated polling-station votes from 2019 and 2024 into seats.</p>
           <div class="meta-row tight">

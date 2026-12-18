@@ -107,7 +107,7 @@ format:
           <h3>Decentralizing Democratic Erosion: Local Election Suspensions in the World's Largest Democracy</h3>
           <div class="meta-row">
             <p class="meta-text"><em>With <a href="https://alyssaheinze.github.io/">Alyssa Heinze</a></em></p>
-            <span class="pill">Under Review</span>
+            <span class="pill">Revise and Resubmit, American Political Science Review</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">

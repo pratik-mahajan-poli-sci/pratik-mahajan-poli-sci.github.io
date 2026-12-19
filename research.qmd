@@ -171,14 +171,14 @@ format:
         <article class="entry-card">
           <h3>Two Roads to Environmental Exposure: The Politics of Downgrading in India and Downsizing in Brazil</h3>
           <div class="meta-row">
-            <span class="pill">Working Paper</span>
+            <span class="pill">Under Review</span>
           </div>
         </article>
 
         <article class="entry-card">
           <h3>Who Secures Individual Forest Rights? The Politics of Land Recognition in India</h3>
           <div class="meta-row">
-            <span class="pill">Work in Progress</span>
+            <span class="pill">Working Paper</span>
           </div>
         </article>
 

@@ -155,7 +155,7 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>The Politics of Scheduled Tribe Representation in India</h3>
+          <h3>Represented Apart: Territory and Indigenous Power in Indian Democracy</h3>
           <div class="meta-row">
             <span class="pill">Book Project</span>
             <details class="inline-toggle">

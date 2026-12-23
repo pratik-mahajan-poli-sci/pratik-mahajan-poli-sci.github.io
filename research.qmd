@@ -157,7 +157,7 @@ format:
         <article class="entry-card">
           <h3>The Politics of Scheduled Tribe Representation in India</h3>
           <div class="meta-row">
-            <span class="pill">Work in Progress</span>
+            <span class="pill">Book Project</span>
           </div>
         </article>
       </div>
@@ -191,7 +191,7 @@ format:
         <article class="entry-card">
           <h3>Claiming the Land: Indigeneity and Territorial Rights in Comparative Perspective</h3>
           <div class="meta-row">
-            <span class="pill">Dissertation in Progress</span>
+            <span class="pill">Book Project</span>
           </div>
         </article>
 

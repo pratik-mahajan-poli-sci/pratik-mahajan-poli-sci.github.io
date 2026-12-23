@@ -119,7 +119,7 @@ format:
 
 
         <article class="entry-card">
-          <h3>When Representation Disappears: Nested Local Government and Bureaucratic Takeover in India</h3>
+          <h3>Layered Representation: Nested Elected Government and the Local Translation of Demand</h3>
           <div class="meta-row">
             <span class="pill">Working Paper</span>
             <details class="inline-toggle">
@@ -181,7 +181,7 @@ format:
     <div class="feature-layout">
       <div class="card-stack">
         <article class="entry-card">
-          <h3>Two Roads to Environmental Exposure: The Politics of Downgrading in India and Downsizing in Brazil</h3>
+          <h3>Two Roads to Dismantling Environmental Protection: Evidence from Brazil and India</h3>
           <div class="meta-row">
             <span class="pill">Under Review</span>
             <details class="inline-toggle">

@@ -226,13 +226,13 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>Claiming the Land: Indigeneity and Property Rights in Comparative Perspective</h3>
+          <h3>Reclaiming Property: Indigeneity and Land Rights in Comparative Perspective</h3>
           <div class="meta-row">
             <span class="pill">Book Project</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">
-                <p>Governments from India to the United States return land to Indigenous peoples. Yet ownership seldom brings the authority to govern the land. Why do states give back property but keep the power to rule it? I argue that states return the parts of property that are costly to administer while holding on to the parts that give their land agencies authority. The book compares individual and communal forest rights in India with the Land Buy-Back Program for Tribal Nations in the United States, which bought divided shares in reservation land and transferred them to tribes. In both countries, a single agency has long governed Indigenous land and keeps much of its say after the land changes hands. Drawing on administrative records, surveys, fieldwork and tribal consultations, I examine when ownership brings rule with it, and why communities that already govern themselves are best placed to turn one into the other.</p>
+                <p>Governments from India to the United States now return land to Indigenous peoples. What has the new owner got? I argue that three things can come back, and that they seldom travel together. <em>Recognition</em> settles who owns the land and <em>scope</em> how much of it, while <em>rule</em> is the authority to decide its use. The agency that long administered the land can yield the first, but it holds on to the last, because its place depends on being asked. The result is <em>titular ownership</em>, in which a people owns land that others govern. The book joins a philosophy of property to a comparison of forest rights in India and the purchase of divided reservation land for tribes in the United States. Using claims records, land files, surveys and tribal consultations, it shows how the state remains in the new title, and asks what a just return of land would require.</p>
               </div>
             </details>
           </div>

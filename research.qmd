@@ -154,13 +154,13 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>In the Village's Name: The Politics of Indigenous Self-Government under India's PESA Act</h3>
+          <h3>Self-Government on Sufferance: The Politics of Indigenous Local Governance in India</h3>
           <div class="meta-row">
             <span class="pill">Work in Progress</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">
-                <p>Governments increasingly promise Indigenous peoples both a share of public office and the right to govern themselves. Does the first bring the second? I distinguish <em>self-government by office</em>, in which the state fills its own elected offices with Indigenous people, from <em>self-government by assembly</em>, in which the community decides in its own meeting. I argue that governments give offices readily, because an officeholder works inside the state, but hold back the assembly's powers, because these would take decisions away from it. I provide evidence for this theory from India's PESA Act of 1996, using state rules, legislative debates, village records and an original survey. Reserved offices arrived years before the rules that would let assemblies decide, and the rules often route decisions back through officeholders or officials. Residents want the assembly to decide. Representation can thus grow while a community's own authority stays thin.</p>
+                <p>Governments increasingly bring Indigenous peoples into public office and public programs. Does this inclusion let them govern themselves? I argue that it widens the <em>power to claim</em>, or the standing to ask the state for what it offers, while officials keep the <em>power to decide</em>, or the authority to make a choice that binds the state. States want Indigenous people inside their institutions but fear losing land and money, so decisions meet limits of territory, timing, procedure and finality. The result is <em>self-government on sufferance</em>, which reaches only as far as the state allows. I study India's PESA Act of 1996 with records of 129,525 gram panchayats, legislative debates and original surveys. At PESA's borders, residents attend assemblies more often, while local revenue and forest plans barely differ. Claims to public work rise mainly where the border also divides districts. When a village refuses, officials can supply the consent themselves.</p>
               </div>
             </details>
           </div>

@@ -10,7 +10,7 @@ format:
     code-link: true
     grid:
       body-width: 900px
-image: "Pratik Informal headshot.jpg"
+image: "Portrait December 2026.png"
 about: 
   template: trestles
   image-shape: rounded

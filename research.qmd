@@ -167,13 +167,13 @@ format:
         </article>
 
         <article class="entry-card">
-          <h3>Reclaiming Self-Government: Why Representation Is Not Enough for Indigenous Peoples in India</h3>
+          <h3>Reclaiming Self-Government: The Limits of Representation for Indigenous Authority</h3>
           <div class="meta-row">
             <span class="pill">Book Project</span>
             <details class="inline-toggle">
               <summary>Read Abstract</summary>
               <div class="toggle-panel">
-                <p>Democracies often answer Indigenous demands for self-government with representation. Why do they grant the second more readily than the first? I argue that they are distinct goods. Representation gives a people a voice in decisions a majority makes, while self-government gives it authority over its own decisions. Representation brings a state legitimacy at little cost, but a people with authority can refuse what the state wants. States therefore keep the power to override it. I call the result <em>self-government on sufferance</em>, or authority that lasts only as long as officials tolerate it. I develop this theory from India's Scheduled Tribes, an Indigenous minority of over 100 million people, and test it in Mexico, the United States, Chile, Brazil and Peru. Seats bring a voice that is usually outvoted, while officials can override or delay what communities decide. Drawing on republican theories of freedom, I ask what would make self-government secure.</p>
+                <p>Democracies answer Indigenous demands for self-government with representation. Why do they grant seats more readily than authority? I argue that the answer lies in territory. Many Indigenous peoples are outnumbered in the country yet a majority in the places where they live. Representation takes decisions to legislatures in which they are outvoted, while self-government would let them refuse what the state wants from their land. States therefore extend the first and withhold the second. They draw borders that divide a people and leave village authority open to officials, a condition I call <em>self-government on sufferance</em>. I develop this theory from India's Scheduled Tribes, who number over 100 million, and test it in the United States and Latin America. Seats bring a voice that is usually outvoted, and state borders cut through the regions where they are the majority. Drawing on republican theories of freedom, I ask what would make their authority secure.</p>
               </div>
             </details>
           </div>
